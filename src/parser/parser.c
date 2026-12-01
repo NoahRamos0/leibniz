@@ -1,7 +1,3 @@
-//
-// Created by stand on 11/30/2026.
-//
-#
 #include <stdio.h>
 
 #include "include/parser.h"
