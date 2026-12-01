@@ -6,12 +6,15 @@
 #include "parser/include/parser.h"
 #include "parser/include/lexer.h"
 
-int main() {
-    const char *test = "3 +(4x + 5) + 9x + 2(";
+// ./leibniz.exe "3x+4+(+2x+1"
+int main(int argc, char* argv[]) {
+    const char *test = argv[1];
     TokenStream stream = Tokenize(test);
+    paren_close(stream);
 
-    printf("%d", SearchForFirstToken(stream ,IDENTIFIER));
-    printf("%d", paren_close(stream));
+    for (int i = 0; i < stream.size; i++) {
+        printf("%s\n", TokenTypeToStr(stream.content[i].type));
+    }
 
     free(stream.content);
     return 0;
