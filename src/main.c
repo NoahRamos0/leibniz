@@ -1,7 +1,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-// Later will turn into input file
+
 
 #include "parser/include/parser.h"
 #include "parser/include/lexer.h"
