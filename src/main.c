@@ -1,8 +1,6 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-
-
 #include "parser/include/parser.h"
 #include "parser/include/lexer.h"
 
