@@ -1,7 +1,3 @@
-//
-// Created by stand on 12/1/2026.
-//
-
 #pragma once
 #include <stdlib.h>
 #include <stdio.h>
