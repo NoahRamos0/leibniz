@@ -3,8 +3,8 @@
 
 // Later will turn into input file
 
-#include "../parser/include/lexer.h"
-#include "../parser/include/parser.h"
+#include "parser/include/parser.h"
+#include "parser/include/lexer.h"
 
 int main() {
     const char *test = "3 +(4x + 5) + 9x + 2(";

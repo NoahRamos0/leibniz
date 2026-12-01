@@ -6,8 +6,8 @@
 
 #include "include/parser.h"
 #include "include/lexer.h"
-#include "../utils/strutil.h"
-#include "../utils/errorutils.h"
+#include "../../utils/strutil.h"
+#include "../../utils/errorutils.h"
 
 
 // Remember, when using Tokenize, ALWAYS FREE THE RESULTING TOKENSTREAM!!
