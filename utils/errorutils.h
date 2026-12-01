@@ -7,7 +7,7 @@
 
 
 #ifndef error
-#define error(fmt, ...) (fflush(stdout), fprintf(stderr, "\n" fmt "\n", ##__VA_ARGS__))
+#define error(fmt, ...) (fflush(stdout), fprintf(stderr, "\n" fmt "\n" __VA_OPT__(,) __VA_ARGS__))
 #endif
 
 #endif //LEIBNIZ_ERRORUTILS_H
