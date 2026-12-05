@@ -14,6 +14,7 @@ typedef enum {
     LEFT_PAREN, RIGHT_PAREN,
 
     IDENTIFIER, EQUAL,
+    TOK_PERIOD,
     TOK_EOF
 } token_type;
 
@@ -38,10 +39,11 @@ static token_type DetermineIdealStrType(const char* ideal_string) {
             case '*': return MUL;
             case '/': return DIV;
             case '=': return EQUAL;
+            case '.': return TOK_PERIOD;
             case '\0': return TOK_EOF;
             default: {
                 if (isalpha(current)) { return IDENTIFIER; }
-                if (isdigit(current)) { return NUMBER; }
+                if (isdigit(current)) {return NUMBER;}
             };
         }
     }
@@ -59,6 +61,7 @@ static char* TokenTypeToStr(token_type type) {
         case LEFT_PAREN: return "LEFT_PAREN";
         case RIGHT_PAREN: return "RIGHT_PAREN";
         case EQUAL: return "EQUAL";
+        case TOK_PERIOD: return "TOK_PERIOD";
         case TOK_EOF: return "TOK_EOF";
         default: return "NONE";
     }

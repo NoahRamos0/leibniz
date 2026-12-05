@@ -1,4 +1,5 @@
 #include <stdio.h>
+
 #include "include/parser.h"
 #include "include/lexer.h"
 #include "../../utils/strutil.h"
@@ -27,8 +28,8 @@ TokenStream Tokenize(const char* file_content) {
     return tokens;
 }
 
-
-bool paren_close(TokenStream stream) {
+// may be a redudant function to even have here
+bool paren_close(const TokenStream stream) {
     int depth = 0;
     size_t last_index = 0;
     for (size_t i = 0; i < stream.size; i++) {
@@ -41,8 +42,6 @@ bool paren_close(TokenStream stream) {
                 return false;
             };
         }
-
-
     } if (depth != 0) { error("Unpaired '(' at index: %zu\n", last_index);}
 
     return depth == 0;
